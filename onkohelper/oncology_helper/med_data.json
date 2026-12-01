@@ -2110,5 +2110,35 @@
             }
         ],
         "esilääkitys": "Ei rutiininomaista esilääkitystä."
+    },
+    "Atetsolitsumabi + Bevasitsumabi (maksasyöpä / HCC)": {
+        "sykli": "21 vuorokautta",
+        "syöpätyypit": [
+            "Maksasyöpä"
+        ],
+        "kontrollit": "U-AlbKre 1 kk ja 3 kk kohdalla. Verenpaine. IO-lab.",
+        "lääkkeet": [
+            {
+                "nimi": "Atetsolitsumabi",
+                "reitti": "IV",
+                "annos": 1200,
+                "yksikkö": "mg (kiinteä)",
+                "päivät": [
+                    1
+                ],
+                "lisätieto": "1. infuusio 60 min, sitten 30 min."
+            },
+            {
+                "nimi": "Bevasitsumabi",
+                "reitti": "IV",
+                "annos": 15,
+                "yksikkö": "mg/kg",
+                "päivät": [
+                    1
+                ],
+                "lisätieto": "Annetaan atetsolitsumabin jälkeen."
+            }
+        ],
+        "esilääkitys": "Ei rutiininomaista esilääkitystä."
     }
 }
