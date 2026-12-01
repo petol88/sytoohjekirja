@@ -879,12 +879,12 @@
             {
                 "nimi": "Fluorourasiili",
                 "reitti": "IV",
-                "annos": 2600,
+                "annos": 2400,
                 "yksikkö": "mg/m2",
                 "päivät": [
                     1
                 ],
-                "lisätieto": "24 h jatkuva infuusio pumpulla (päivä 1)."
+                "lisätieto": "22 h jatkuva infuusio pumpulla (päivä 1)."
             }
         ],
         "esilääkitys": "Deksametasoni 8mg, Palonosetroni 250 microg, Pegfilgrastiimi 6mg 24-48h sytostaattihoidon jälkeen."
